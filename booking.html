@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PetStay | Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo"><img src="https://i.pinimg.com/736x/bb/aa/0c/bbaa0cfc46288ef17897b6e6c5e5a90d.jpg" alt="PetStay Logo" class="logo-img">
+    PETSTAY
+  </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="booking.html" class="active">Booking</a>
+      <a href="login.html" class="nav-btn">
+   Login
+  </a>
+    </nav>
+  </header>
+
+  <!-- BOOKING SECTION -->
+  <section class="booking-section">
+    <h1 class="booking-title">Booking Form</h1>
+
+    <div class="booking-container">
+
+      <!-- FORM -->
+      <form class="booking-form" onsubmit="addBooking(event)">
+        <input type="text" id="ownerName" placeholder="Owner Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="text" id="petName" placeholder="Pet Name" required />
+
+        <select id="petSize">
+          <option value="0">Small (+HKD 0)</option>
+          <option value="100">Medium (+HKD 100)</option>
+          <option value="200">Large (+HKD 200)</option>
+        </select>
+
+        <select id="roomType">
+          <option value="500">Cozy Paw Suite — HKD 220 / day</option>
+          <option value="920">Premium Paw Suite — HKD 420 / classic</option>
+          <option value="920">Penthouse Paw Suite — HKD 620 / Premium</option>
+          <option value="920">Content us for custom package.</option>
+        <input type="date" id="checkIn" required />
+        <input type="date" id="checkOut" required />
+
+        <textarea placeholder="Special Notes"></textarea>
+
+        <button type="submit" class="primary-btn">Book Now</button>
+      </form>
+
+      <!-- TABLE -->
+      <div class="booking-summary">
+        <h3>Booking Table</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Owner</th>
+              <th>Pet</th>
+              <th>Room</th>
+              <th>Nights</th>
+              <th>Total (HKD)</th>
+            </tr>
+          </thead>
+          <tbody id="bookingList"></tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+  <!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <div class="footer-brand">
+        <img src="https://i.pinimg.com/736x/bb/aa/0c/bbaa0cfc46288ef17897b6e6c5e5a90d.jpg" alt="PetStay Logo" class="footer-logo">
+        <div>
+          <strong>PETSTAY</strong>
+          <span>Premium Resort For Pets.</span>
+        </div>
+      </div>
+
+      <p class="footer-copy">
+        © 2026 PetStay. All Rights Reserved.<br>
+        Concept & Creation: Yair Myat Kyaw @ Nickii | L3C42 | Gusto Collage
+      </p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-actions">
+      <a href="index.html" class="footer-btn ghost">Back to Home</a>
+      <a href="pricing.html" class="footer-btn primary">View Packages</a>
+    </div>
+
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

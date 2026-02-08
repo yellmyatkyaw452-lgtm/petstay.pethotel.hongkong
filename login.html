@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PetStay | Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Main site CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="logo"><img src="https://i.pinimg.com/736x/bb/aa/0c/bbaa0cfc46288ef17897b6e6c5e5a90d.jpg" alt="PetStay Logo" class="logo-img">
+    PETSTAY
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="facilities.html">Facilities</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="booking.html">Booking</a>
+    <a href="login.html" class="nav-btn active" id="authBtn">Login</a>
+  </nav>
+</header>
+
+<!-- ================= LOGIN ================= -->
+<section class="login-section">
+
+  <!-- LOGIN CARD -->
+  <div class="login-card">
+    <h2>Login</h2>
+    <p class="hint">
+      Demo login for assignments (stored in localStorage).
+    </p>
+
+    <input type="email" id="loginEmail" placeholder="Email" required>
+    <input type="password" id="loginPassword" placeholder="Password" required>
+
+    <div class="login-actions">
+      <button class="primary-btn" onclick="login()">Login</button>
+      <button class="ghost-btn" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- ACCOUNT STATUS -->
+  <div class="status-card">
+    <h3>Account Status</h3>
+    <p id="statusText">Not logged in</p>
+
+    <a href="booking.html" class="primary-btn small">Go to Booking</a>
+  </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <div class="footer-brand">
+        <img src="https://i.pinimg.com/736x/bb/aa/0c/bbaa0cfc46288ef17897b6e6c5e5a90d.jpg" alt="PetStay Logo" class="footer-logo">
+        <div>
+          <strong>PETSTAY</strong>
+          <span>Premium Resort For Pets.</span>
+        </div>
+      </div>
+
+      <p class="footer-copy">
+        © 2026 PetStay. All Rights Reserved.<br>
+        Concept & Creation: Yair Myat Kyaw @ Nickii | L3C42 | Gusto Collage
+      </p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-actions">
+      <a href="index.html" class="footer-btn ghost">Back to Home</a>
+      <a href="booking.html" class="footer-btn primary">Book Now</a>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

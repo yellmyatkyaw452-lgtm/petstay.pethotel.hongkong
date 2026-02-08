@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PetStay | Pricing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo"><img src="https://i.pinimg.com/736x/bb/aa/0c/bbaa0cfc46288ef17897b6e6c5e5a90d.jpg" alt="PetStay Logo" class="logo-img">
+    PETSTAY
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="facilities.html">Facilities</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="pricing.html" class="active">Pricing</a>
+    <a href="booking.html">Booking</a>
+     <a href="login.html" class="nav-btn">
+   Login
+  </a>
+  </nav>
+</header>
+
+<!-- PRICING SECTION -->
+<section class="pricing-section">
+
+  <h1 class="pricing-title">Pricing</h1>
+  <p class="pricing-subtitle">
+    Pick a plan. Your quote is calculated automatically in the booking form.
+  </p>
+
+  <div class="pricing-grid">
+
+    <!-- Day -->
+    <div class="price-card">
+      <span class="plan-icon">D</span>
+      <h3>Day </h3>
+      <h2>HKD 220 <span>/ day</span></h2>
+
+      <ul>
+        <li>Cozy Paw Suite</li>
+        <li>Two walk per day</li>
+        <li>External play area, agility track</li>
+        <li>Sand digging the pit</li>
+        <li>Clean routine</li>
+      </ul>
+
+      <button class="primary-btn"
+        onclick="selectPlan('Classic Stay', 320)">
+        Book Now
+      </button>
+    </div>
+
+    <!-- Classic -->
+    <div class="price-card featured">
+      <span class="plan-icon">C</span>
+      <h3>Classic</h3>
+      <h2>HKD 420 <span>/ night</span></h2>
+
+      <ul>
+        <li>Premium Paw Suite</li>
+        <li>2× enrichment sessions,zen zone</li>
+        <li>Gromming session</li>
+        <li>Zen zone</li>
+        <li>3 walk activites per day, indoor play barn,</li>
+        <li>Priority check-in</li>
+      </ul>
+
+      <button class="primary-btn"
+        onclick="selectPlan('Signature Suite', 620)">
+        Book Now
+      </button>
+    </div>
+
+    <!-- Premium -->
+    <div class="price-card">
+      <span class="plan-icon">P</span>
+      <h3>Premium</h3>
+      <h2>HKD 620 <span>/ night</span></h2>
+
+      <ul>
+        <li>Penthouse Paw Suite</li>
+        <li>4 walks/activities per day </li>
+        <li>3× enrichment sessions, private grass area.</li>
+        <li>Daily report,updates and photos</li>
+        <li>Treats (as agreed with owner)</li>
+      </ul>
+
+      <button class="primary-btn"
+        onclick="selectPlan('Elite Care', 920)">
+        Book Now
+      </button>
+    </div>
+
+  </div>
+</section>
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <div class="footer-brand">
+        <img src="https://i.pinimg.com/736x/bb/aa/0c/bbaa0cfc46288ef17897b6e6c5e5a90d.jpg" alt="PetStay Logo" class="footer-logo">
+        <div>
+          <strong>PETSTAY</strong>
+          <span>Premium Resort For Pets.</span>
+        </div>
+      </div>
+
+      <p class="footer-copy">
+        © 2026 PetStay. All Rights Reserved.<br>
+        Concept & Creation: Yair Myat Kyaw @ Nickii | L3C42 | Gusto Collage
+      </p>
+    </div>
+
+    <div class="footer-actions">
+      <a href="index.html" class="footer-btn ghost">Back to Home</a>
+      <a href="booking.html" class="footer-btn primary">Book Now</a>
+    </div>
+
+
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
